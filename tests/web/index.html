@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Command palette fixture</title>
+    <style>
+      body { font: 16px system-ui; max-width: 32rem; margin: 4rem auto; padding: 0 1rem }
+      [cmdk-root] { padding: 1rem; background: white; border: 1px solid #b9c3d2; border-radius: 8px }
+      [cmdk-input] { box-sizing: border-box; width: 100%; padding: .625rem; font: inherit }
+      [cmdk-list] { max-height: 12rem; overflow: auto; margin-top: .5rem }
+      [cmdk-item], [cmdk-group-heading], [cmdk-empty] { padding: .4rem .625rem }
+      [cmdk-group-heading] { color: #405678; font-size: .875rem }
+      [cmdk-item][data-selected="true"] { background: #e0ecff }
+      [cmdk-item][data-disabled="true"] { color: #626e81 }
+      [cmdk-overlay] { position: fixed; inset: 0; background: rgb(17 24 39 / .4) }
+      [cmdk-dialog] { position: fixed; top: 10%; left: 50%; transform: translateX(-50%); width: min(32rem, calc(100% - 2rem)) }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/main.jsx"></script>
+  </body>
+</html>

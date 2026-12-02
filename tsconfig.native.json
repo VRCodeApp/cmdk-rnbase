@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.web.json",
+  "compilerOptions": {
+    "customConditions": ["react-native"],
+    "moduleSuffixes": [".native", ""],
+    "lib": ["ES2022"],
+    "types": ["react", "react-native"],
+    "skipLibCheck": true,
+    "outDir": "./dist/types/native"
+  },
+  "files": ["packages/core/src/index.native.tsx"]
+}
