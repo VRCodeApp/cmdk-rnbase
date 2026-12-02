@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "cmdk-rnbase",
+    "owner": "improvelabs",
+    "slug": "cmdk-rnbase",
+    "platforms": ["web"],
+    "plugins": ["expo-router"],
+    "experiments": { "tsconfigPaths": false },
+    "web": {
+      "output": "static",
+      "favicon": "./public/icon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f75a4011-bd65-4954-bcb1-bcb4ceb69a0d"
+      }
+    }
+  }
+}
